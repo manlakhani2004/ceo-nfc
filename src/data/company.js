@@ -61,7 +61,7 @@ export const links = {
 // Official accounts, taken from the website's Organization schema (`sameAs`).
 // No YouTube channel is published by the company, so none is shown.
 export const socials = [
-  { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/company/qrious-tech/' },
+  { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/rikin-thakkar-3770083b/' },
   { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/qrioustechteam.llp' },
   { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/qrioustech/' },
   { id: 'x', label: 'X', url: 'https://x.com/qrious_tech' },
